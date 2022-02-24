@@ -8,6 +8,7 @@ Information on references is provided below.
 
 ## Note
 
+- [GraphQL スターターパック | Prisma + NestJS + Next.JS製 個人ブログサイトをCloud Runで運用しよう](https://zenn.dev/waddy/books/graphql-nestjs-nextjs-bootcamp)
 
 
 ## Girhub
