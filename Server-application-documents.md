@@ -14,3 +14,4 @@ Server application reference.
 ### Framework
 
 - [Fastify+TypeScript で新規プロジェクトを作成](https://dev.classmethod.jp/articles/fastify-typescript-getting-started/)
+- [fastifyをDockerで動かしてみてハマったポイント](https://qiita.com/Yoyo-kikuchi/items/d4350060c253b8e00ad4)
