@@ -8,7 +8,8 @@ Server application reference.
 
 ### Heroku
 
-[【Heroku】Docker によるデプロイの知見](https://zenn.dev/daijiro/articles/deploying-with-docker-on-heroku)
+- [【Heroku】Docker によるデプロイの知見](https://zenn.dev/daijiro/articles/deploying-with-docker-on-heroku)
+- [Docker Compose を使用したローカル開発](https://devcenter.heroku.com/ja/articles/local-development-with-docker-compose)
 
 
 ### Framework
