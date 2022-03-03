@@ -6,6 +6,14 @@ Server application reference.
 ## Note
 
 
+## fastify
+
+- [fastify](https://www.fastify.io/)
+
+## 
+
+- [Auth0 と auth0-spa-js を使った独自Backend APIのアクセス制御方法の整理](Auth0 と auth0-spa-js を使った独自Backend APIのアクセス制御方法の整理)
+
 ## Docker
 
 - [FrancescoXX/study-with-me-fastify-docker](https://github.com/FrancescoXX/study-with-me-fastify-docker)
