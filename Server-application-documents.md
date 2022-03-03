@@ -13,4 +13,4 @@ Server application reference.
 
 ### Framework
 
-- [Fastify](https://dev.classmethod.jp/articles/fastify-typescript-getting-started/)
+- [Fastify+TypeScript で新規プロジェクトを作成](https://dev.classmethod.jp/articles/fastify-typescript-getting-started/)
