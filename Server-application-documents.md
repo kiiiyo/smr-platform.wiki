@@ -12,7 +12,7 @@ Server application reference.
 
 ## 
 
-- [Auth0 と auth0-spa-js を使った独自Backend APIのアクセス制御方法の整理](Auth0 と auth0-spa-js を使った独自Backend APIのアクセス制御方法の整理)
+- [Auth0 と auth0-spa-js を使った独自Backend APIのアクセス制御方法の整理](https://zenn.dev/corocn/articles/374b8695da9411)
 
 ## Docker
 
