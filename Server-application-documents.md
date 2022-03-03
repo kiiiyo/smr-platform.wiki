@@ -10,7 +10,7 @@ Server application reference.
 
 - [fastify](https://www.fastify.io/)
 
-## 
+## Auth0
 
 - [Auth0 と auth0-spa-js を使った独自Backend APIのアクセス制御方法の整理](https://zenn.dev/corocn/articles/374b8695da9411)
 - [Next.js/Node.js環境にAuth0で認証を実装する](https://zenn.dev/shin_k_2281/scraps/1701e4bfdedc1f)
