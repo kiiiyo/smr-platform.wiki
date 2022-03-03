@@ -9,6 +9,8 @@ Server application reference.
 ## Docker
 
 - [FrancescoXX/study-with-me-fastify-docker](https://github.com/FrancescoXX/study-with-me-fastify-docker)
+- [Deploying with Heroku](https://backstage.io/docs/deployment/heroku)
+
 
 ### Heroku
 
