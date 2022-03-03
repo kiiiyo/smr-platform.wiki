@@ -9,3 +9,8 @@ Server application reference.
 ### Heroku
 
 [【Heroku】Docker によるデプロイの知見](https://zenn.dev/daijiro/articles/deploying-with-docker-on-heroku)
+
+
+### 
+
+- [Fastify](https://dev.classmethod.jp/articles/fastify-typescript-getting-started/)
